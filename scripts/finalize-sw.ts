@@ -33,13 +33,15 @@ async function main() {
     integrity?: Record<string, string>;
   };
 
-  // Compute SHA-256 for every built asset in web/dist (excluding sw.js, asset-manifest.json, and hosting config)
+  // Compute SHA-256 for every immutable built asset in web/dist
+  // (excluding sw.js, asset-manifest.json, vercel.json, and index.html which edge hosts may augment)
   const allFiles = walkFiles(distDir, distDir)
     .filter(
       (rel) =>
         rel !== "sw.js" &&
         rel !== "asset-manifest.json" &&
-        rel !== "vercel.json",
+        rel !== "vercel.json" &&
+        rel !== "index.html",
     )
     .sort();
 
