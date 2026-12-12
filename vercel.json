@@ -1,4 +1,7 @@
 {
+  "installCommand": "bun install --frozen-lockfile",
+  "buildCommand": "bun run web:build",
+  "outputDirectory": "web/dist",
   "headers": [
     {
       "source": "/sw.js",
