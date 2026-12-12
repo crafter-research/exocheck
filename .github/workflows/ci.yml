@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Enforce immutable oracle and frozen inputs on pull requests
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          git diff --exit-code "origin/${{ github.base_ref }}" -- ':(glob)labs/*/oracle/**' ':(glob)labs/*/work/data/**'
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.3.14"
+
+      - name: Setup uv and Python
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install R (base Rscript for language-agnostic conformance)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends r-base-core
+
+      - name: Install JS dev dependencies and check formatting
+        run: |
+          bun install --frozen-lockfile
+          bunx biome check
+
+      - name: Sync Python dev environment
+        run: uv sync --no-config
+
+      - name: Stage Pyodide assets and generate CI conformance receipt
+        run: |
+          bun run fetch:pyodide
+          bun run build:receipt
+
+      - name: TypeScript oracle, SHA-256 fallback, anatomy, and i18n tests
+        run: bun test
+
+      - name: Python oracle parity, mutator baseline, and watchdog tests
+        run: uv run --no-config pytest -v
+
+      - name: Verify seeded Lab 01 is green in pytest yet FAILS both external oracles with exact 3 observations
+        run: |
+          uv run --no-config pytest labs/01-frozen-oracle/work -q
+          ts_out=$(bun run scripts/check-lab.ts labs/01-frozen-oracle --seeded --json || true)
+          echo "$ts_out" | jq -e '.status == "FAIL" and .manifest_verified == true and .scenarios_passed == 1 and ([.observations[].scenario] | sort) == ["inverted_sequence", "mixed_cutoff", "pliego_011"]'
+          py_out=$(uv run --no-config exocheck verify labs/01-frozen-oracle --mode work --json || true)
+          echo "$py_out" | jq -e '.status == "FAIL" and .manifest_verified == true and .scenarios_passed == 1 and ([.observations[].scenario] | sort) == ["inverted_sequence", "mixed_cutoff", "pliego_011"]'
+
+      - name: Verify Python solution passes pytest + Hypothesis + external oracle
+        run: |
+          uv run --no-config pytest labs/01-frozen-oracle/solution -q
+          bun run scripts/check-lab.ts labs/01-frozen-oracle --solution
+          uv run --no-config exocheck verify labs/01-frozen-oracle --mode solution
+
+      - name: Verify R conformance passes the identical SHA-256 pinned oracle
+        run: |
+          Rscript labs/01-frozen-oracle/conformance/resumen.R labs/01-frozen-oracle/work/data out-r
+          bun run scripts/check-lab.ts labs/01-frozen-oracle --artifacts out-r
+          uv run --no-config exocheck verify labs/01-frozen-oracle --artifacts out-r
+
+      - name: Build offline browser workbench, integrity-pinned Service Worker, and classroom LAN pack
+        run: bun run pack:lab01
+
+      - name: Verify Python wheel/sdist build cleanly
+        run: uv build --no-config

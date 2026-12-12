@@ -1,0 +1,59 @@
+{
+  "name": "exocheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open external-oracle acceptance-boundary protocol and zero-dependency evaluator for independently verifying agent-written research code.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "homepage": "https://exocheck.crafter.ing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crafter-research/exocheck"
+  },
+  "author": "Crafter Research <https://research.crafter.ing>",
+  "keywords": [
+    "research-software",
+    "verification",
+    "external-oracle",
+    "acceptance-boundary",
+    "reproducibility",
+    "testing",
+    "rse",
+    "pyodide"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/oracle/index.ts",
+      "default": "./src/oracle/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "bun test",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check:seeded": "bun run scripts/check-lab.ts labs/01-frozen-oracle --seeded",
+    "check:solution": "bun run scripts/check-lab.ts labs/01-frozen-oracle --solution",
+    "check:r": "Rscript labs/01-frozen-oracle/conformance/resumen.R labs/01-frozen-oracle/work/data /tmp/exocheck-out-r && bun run scripts/check-lab.ts labs/01-frozen-oracle --artifacts /tmp/exocheck-out-r",
+    "freeze:lab01": "bun run scripts/freeze-manifest.ts labs/01-frozen-oracle",
+    "rebuild:csvs": "bun run scripts/build-lab01-csvs.ts && bun run scripts/freeze-manifest.ts labs/01-frozen-oracle",
+    "build:receipt": "bun run scripts/build-receipt.ts",
+    "fetch:pyodide": "bun run scripts/fetch-pyodide.ts",
+    "web:dev": "bun run scripts/build-receipt.ts && vite --config web/vite.config.ts",
+    "web:build": "bun run scripts/fetch-pyodide.ts && bun run scripts/build-receipt.ts && vite build --config web/vite.config.ts && bun run scripts/finalize-sw.ts",
+    "pack:lab01": "bun run web:build && bun run scripts/build-lab-pack.ts"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@wterm/just-bash": "^0.6.1",
+    "@wterm/react": "^0.6.1",
+    "just-bash": "^3.6.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}

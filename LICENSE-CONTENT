@@ -1,0 +1,22 @@
+Content and Dataset Licensing for ExoCheck
+
+1. Educational content, lab instructions, bilingual guides, skills, and prose documentation
+   under `labs/*/README.md`, `skills/`, `spec/*.md`, `README.md`, `README.es.md`, and `LIMITS.md`
+   are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. ExoCheck's original benchmark annotations, failure logs, and constructed replay traces
+   under `labs/*/replay/` and synthetic stress-case annotations in `oracle/provenance/derivations.json`
+   are dedicated to the public domain under CC0 1.0 Universal (CC0 1.0).
+   Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+   Mandatory upstream public-record attribution:
+   Underlying budget figures in `labs/01-frozen-oracle/work/data/` and receipt envelopes under
+   `labs/01-frozen-oracle/oracle/provenance/` originate from public records published by Peru's
+   Ministerio de Economia y Finanzas (MEF Consulta Amigable / SIAF), captured via
+   `crafter-research/amigable` (Apache-2.0). Attribution to MEF Consulta Amigable is mandatory
+   when reusing those fiscal figures (see `NOTICE`).
+
+3. All source code, JSON schemas (`spec/*.schema.json`), lab configuration JSON, Python/R/TS
+   implementations, scripts, and CI workflows are licensed under the Apache License, Version 2.0
+   (see `LICENSE`).

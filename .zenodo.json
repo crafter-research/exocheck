@@ -1,0 +1,30 @@
+{
+  "title": "ExoCheck: An Open External-Oracle Protocol and Bilingual Labs for Independently Verifying Agent-Written Research Code",
+  "description": "Language-agnostic acceptance-boundary protocol (exocheck/0.1), zero-dependency oracle evaluators in TypeScript and Python, stdlib AST mutator, R conformance proof, and bilingual Lab 1 grounded in receipted MEF public budget data.",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Hugo Quispe, Railly",
+      "affiliation": "Crafter Research"
+    }
+  ],
+  "keywords": [
+    "research software engineering",
+    "external oracle",
+    "acceptance boundary",
+    "AI coding agents",
+    "mutation testing",
+    "property-based testing",
+    "reproducibility",
+    "Latin America"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/crafter-research/exocheck",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

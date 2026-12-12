@@ -1,0 +1,25 @@
+{
+  "schema": "exocheck-lab/0.1",
+  "id": "01-frozen-oracle",
+  "protocol": "exocheck/0.1",
+  "default_runtime": "pyodide",
+  "conformance_runtimes": ["python", "rscript"],
+  "packages": ["pytest", "hypothesis"],
+  "output_root": "out",
+  "work_dir": "work",
+  "oracle_dir": "oracle",
+  "solution_dir": "solution",
+  "replay_file": "replay/constructed-replay.jsonl",
+  "i18n": {
+    "en": {
+      "title": "Lab 01: The Frozen Oracle (False-Green Tests)",
+      "subtitle": "MEF Peru public budget execution (2 receipted real slices + 1 synthetic annulment stress case, cut 2026-12-09)",
+      "objective": "Expose three silent data-integrity bugs masked by a green seeded pytest suite, then repair them with executable invariants and verify against a SHA-256 pinned external oracle."
+    },
+    "es": {
+      "title": "Lab 01: El Oráculo Congelado (Tests en Falso Verde)",
+      "subtitle": "Ejecución presupuestal MEF Perú (2 cortes reales con recibo + 1 caso sintético de rebaja, corte 2026-12-09)",
+      "objective": "Detectar tres fallas silenciosas de integridad ocultas tras una suite pytest sembrada en verde, repararlas con invariantes ejecutables y verificar contra un oráculo externo fijado con SHA-256."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "exocheck"
+version = "0.1.0"
+description = "Open external-oracle acceptance-boundary protocol, CLI, and stdlib AST mutator for verifying agent-written research code."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [
+  { name = "Railly Hugo Quispe" },
+  { name = "Crafter Research" },
+]
+keywords = [
+  "research-software-engineering",
+  "verification",
+  "external-oracle",
+  "mutation-testing",
+  "reproducibility",
+  "ai-agents",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://exocheck.crafter.ing"
+Repository = "https://github.com/crafter-research/exocheck"
+Documentation = "https://github.com/crafter-research/exocheck/blob/main/spec/PROTOCOL.md"
+
+[project.scripts]
+exocheck = "exocheck.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+  "hypothesis>=6.120.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/exocheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true

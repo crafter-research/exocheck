@@ -1,0 +1,81 @@
+:root {
+  --paper: #fbfbf9;
+  --ink: #0f1419;
+  --ink-2: #4a5260;
+  --ink-3: #6c7480;
+  --rule: #e3e3de;
+  --rule-strong: #c9c9c2;
+  --code-bg: #f4f4f1;
+  --pass: #0b6b3a;
+  --pass-wash: #eaf4ee;
+  --fail: #b3261e;
+  --fail-wash: #fbecea;
+  --diag: #8a5a00;
+  --diag-wash: #fdf6e7;
+  --boundary: #1d4e89;
+  --boundary-wash: #eef3f9;
+  --term-bg: #0e1116;
+  --term-ink: #d6dae0;
+
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+  --s9: 96px;
+  --radius: 2px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--boundary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--boundary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

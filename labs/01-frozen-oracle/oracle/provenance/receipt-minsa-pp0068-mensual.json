@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1",
+  "command": "budget.get",
+  "url": "https://apps5.mineco.gob.pe/transparencia/mensual/Navegar_6.aspx?_uhc=yes&0=&1=E&2=11&3=011&30=0068&24=&y=2026&ap=ActProy&cpage=1&psize=50&of=col2&od=1",
+  "portal_url": "https://apps5.mineco.gob.pe/transparencia/mensual/default.aspx?y=2026&ap=ActProy&1=E&2=11&3=011&30=0068&24=",
+  "as_of": "2026-11-30",
+  "fetched_at": "2026-12-11T03:15:53.974Z",
+  "body_sha256": "e3dc4b3c12fceeefc418e85029055dfa733219b187d1b47b6a137dde60c560ac",
+  "html_file": "2026-12-11T03-15-53-974Z-e3dc4b3c12.html",
+  "envelope": {
+    "ok": true,
+    "schemaVersion": "1",
+    "command": "budget.get",
+    "query": {
+      "entity": "E.11.011",
+      "year": 2026,
+      "by": "generica",
+      "scope": "todo",
+      "ap": "ActProy",
+      "filters": {
+        "categoria": "0068"
+      },
+      "sort": "-pim",
+      "top": 20,
+      "format": "full",
+      "output": "inline"
+    },
+    "entity": {
+      "id": "E.11.011",
+      "kind": "pliego",
+      "label_mef": "011: M. DE SALUD",
+      "nombre": "M. DE SALUD",
+      "params": {
+        "1": "E",
+        "2": "11",
+        "3": "011"
+      },
+      "ruc": "20131373237",
+      "hierarchy": {
+        "nivel": "E",
+        "sector": {
+          "id": "E.11",
+          "code": "11",
+          "nombre": "SALUD"
+        },
+        "pliego": {
+          "id": "E.11.011",
+          "code": "011",
+          "nombre": "M. DE SALUD"
+        }
+      },
+      "resolved_from": "E.11.011",
+      "match": "exact_id"
+    },
+    "summary": {
+      "pia": "15020454.00",
+      "pim": "58945085.00",
+      "certificacion": "50348757.94",
+      "comp_anual": "48636135.25",
+      "comp_mensual": "47736099.90",
+      "devengado": "19649371.82",
+      "girado": "19428896.29",
+      "avance_pct": 33.3,
+      "pct_certificado": 85.4,
+      "pct_comprometido": 82.5,
+      "fases": {
+        "por_certificar": "8596327.06",
+        "certificado_sin_comprometer": "1712622.69",
+        "comp_anual_sin_mensual": "900035.35",
+        "comprometido_sin_devengar": "28086728.08",
+        "devengado_sin_girar": "220475.53",
+        "saldo_por_devengar": "39295713.18"
+      },
+      "cuello": "comprometido_sin_devengar",
+      "secuencia_invertida": false
+    },
+    "rows": [
+      {
+        "code": "5-2-3",
+        "alias": "2.3",
+        "label": "5-23: BIENES Y SERVICIOS",
+        "pia": "7358321.00",
+        "pim": "35172980.00",
+        "certificacion": "33121885.91",
+        "comp_anual": "32492968.98",
+        "comp_mensual": "32478847.98",
+        "devengado": "9466114.05",
+        "girado": "9345715.48",
+        "avance_pct": 26.9,
+        "pct_certificado": 94.2,
+        "pct_comprometido": 92.4,
+        "share_pim_pct": 59.7,
+        "fases": {
+          "por_certificar": "2051094.09",
+          "certificado_sin_comprometer": "628916.93",
+          "comp_anual_sin_mensual": "14121.00",
+          "comprometido_sin_devengar": "23012733.93",
+          "devengado_sin_girar": "120398.57",
+          "saldo_por_devengar": "25706865.95"
+        },
+        "cuello": "comprometido_sin_devengar",
+        "alertas": [
+          "BAJO_PROMEDIO_ENTIDAD"
+        ],
+        "cui": null,
+        "ssi_url": null
+      },
+      {
+        "code": "6-2-6",
+        "alias": "2.6",
+        "label": "6-26: ADQUISICION DE ACTIVOS NO FINANCIEROS",
+        "pia": "0.00",
+        "pim": "12877611.00",
+        "certificacion": "6379078.44",
+        "comp_anual": "5314833.68",
+        "comp_mensual": "5310870.48",
+        "devengado": "237155.07",
+        "girado": "237155.07",
+        "avance_pct": 1.8,
+        "pct_certificado": 49.5,
+        "pct_comprometido": 41.3,
+        "share_pim_pct": 21.8,
+        "fases": {
+          "por_certificar": "6498532.56",
+          "certificado_sin_comprometer": "1064244.76",
+          "comp_anual_sin_mensual": "3963.20",
+          "comprometido_sin_devengar": "5073715.41",
+          "devengado_sin_girar": "0.00",
+          "saldo_por_devengar": "12640455.93"
+        },
+        "cuello": "por_certificar",
+        "alertas": [
+          "BAJO_PROMEDIO_ENTIDAD"
+        ],
+        "cui": null,
+        "ssi_url": null
+      },
+      {
+        "code": "5-2-1",
+        "alias": "2.1",
+        "label": "5-21: PERSONAL Y OBLIGACIONES SOCIALES",
+        "pia": "7662133.00",
+        "pim": "10894494.00",
+        "certificacion": "10847793.59",
+        "comp_anual": "10828332.59",
+        "comp_mensual": "9946381.44",
+        "devengado": "9946102.70",
+        "girado": "9846025.74",
+        "avance_pct": 91.3,
+        "pct_certificado": 99.6,
+        "pct_comprometido": 99.4,
+        "share_pim_pct": 18.5,
+        "fases": {
+          "por_certificar": "46700.41",
+          "certificado_sin_comprometer": "19461.00",
+          "comp_anual_sin_mensual": "881951.15",
+          "comprometido_sin_devengar": "278.74",
+          "devengado_sin_girar": "100076.96",
+          "saldo_por_devengar": "948391.30"
+        },
+        "cuello": "por_certificar",
+        "alertas": [],
+        "cui": null,
+        "ssi_url": null
+      }
+    ],
+    "compare": null,
+    "page": {
+      "total": 3,
+      "returned": 3,
+      "truncated": false,
+      "rest": null
+    },
+    "warnings": [],
+    "provenance": {
+      "source": "MEF Consulta Amigable (SIAF)",
+      "source_feed": "mensual",
+      "moneda": "PEN_nominal",
+      "label": "calculo_derivado",
+      "unofficial": true,
+      "aviso": "Proyecto independiente y no oficial de Crafter Research. Cifras consultadas en vivo desde MEF Consulta Amigable (SIAF); no sustituyen reportes oficiales del MEF.",
+      "as_of": "2026-11-30",
+      "fetched_at": "2026-12-11T03:15:53.974Z",
+      "url": "https://apps5.mineco.gob.pe/transparencia/mensual/Navegar_6.aspx?_uhc=yes&0=&1=E&2=11&3=011&30=0068&24=&y=2026&ap=ActProy&cpage=1&psize=50&of=col2&od=1",
+      "portal_url": "https://apps5.mineco.gob.pe/transparencia/mensual/default.aspx?y=2026&ap=ActProy&1=E&2=11&3=011&30=0068&24=",
+      "page": "mensual/Navegar_6.aspx",
+      "body_sha256": "e3dc4b3c12fceeefc418e85029055dfa733219b187d1b47b6a137dde60c560ac",
+      "cache": "bypass",
+      "reglas_version": "2026.1",
+      "citation": "MEF Consulta Amigable (mensual, SIAF), corte al 2026-11-30. Fuente (no oficial vía amigable): https://apps5.mineco.gob.pe/transparencia/mensual/default.aspx?y=2026&ap=ActProy&1=E&2=11&3=011&30=0068&24="
+    },
+    "nextSteps": [
+      {
+        "why": "Ver proyectos de inversión con mayor saldo por devengar y alertas",
+        "cli": "amigable project alerts --entity E.11.011 --year 2026",
+        "mcp": {
+          "tool": "project_alerts",
+          "arguments": {
+            "entity": "E.11.011",
+            "year": 2026
+          }
+        }
+      },
+      {
+        "why": "Ver curva mensual de devengado y comparar ritmo contra el año anterior",
+        "cli": "amigable budget get --entity E.11.011 --year 2026 --by mes --compare-year 2025",
+        "mcp": {
+          "tool": "query_budget",
+          "arguments": {
+            "entity": "E.11.011",
+            "year": 2026,
+            "by": "mes",
+            "compareYear": 2025
+          }
+        }
+      }
+    ]
+  }
+}

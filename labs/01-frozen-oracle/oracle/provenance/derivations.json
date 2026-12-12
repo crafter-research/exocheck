@@ -1,0 +1,25 @@
+{
+  "schema": "exocheck-derivations/0.1",
+  "generator": "scripts/build-lab01-csvs.ts",
+  "source_receipts": [
+    "oracle/provenance/receipt-minsa-pp0068-diario.json",
+    "oracle/provenance/receipt-minsa-pp0068-mensual.json",
+    "oracle/provenance/receipt-minsa-generica-diario.json",
+    "oracle/provenance/receipt-dp-generica-diario.json"
+  ],
+  "synthetic_modifications": [
+    {
+      "file": "work/data/inverted_sequence.csv",
+      "derived_from": "oracle/provenance/receipt-minsa-pp0068-diario.json",
+      "row_match": {
+        "generica_code": "5-2-3"
+      },
+      "field": "certificacion_c",
+      "from_value": 3343022100,
+      "to_value": 3185373774,
+      "delta_c": -157648326,
+      "source_feed_marker": "synthetic_annulment",
+      "reason": "Constructed stress case simulating a certification reduction below annual commitment so aggregate certificado_sin_comprometer_c == -18500000 (-S/ 185,000.00), testing the SECUENCIA_INVERTIDA rule documented in amigable/methodology/reglas.md."
+    }
+  ]
+}

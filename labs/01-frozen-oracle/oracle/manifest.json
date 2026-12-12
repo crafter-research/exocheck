@@ -1,0 +1,19 @@
+{
+  "protocol": "exocheck/0.1",
+  "lab_id": "01-frozen-oracle",
+  "algorithm": "sha256",
+  "files": {
+    "oracle/checks.json": "1dcfb8b3af151d62c4d43fa3d37ffe18cbd5ebbbfd205d767ffb89cbfb474c8c",
+    "oracle/expected.json": "603ba1c9aaa323c9e26244699bee94f2fe7181ae0f6e7afd7bf81b2c102a387d",
+    "oracle/provenance/README.md": "a6223d425553b9dba08df5a25d5c976ad08566e7e459d72fc6579972ea5fb24d",
+    "oracle/provenance/derivations.json": "1cbdb0e7bfdad18d7362a1afc6ee8a92fe670e59324669e006f1496fb524683c",
+    "oracle/provenance/receipt-dp-generica-diario.json": "991bc3956a76fd048f7e3e7ede7e06d11c35706ef7c8670cf8fb8e9c78df4f44",
+    "oracle/provenance/receipt-minsa-generica-diario.json": "bc45580df1a2a062323d4b44a90a1e359e58f127c4db442e6c8070648a480677",
+    "oracle/provenance/receipt-minsa-pp0068-diario.json": "04706c3ecabe639c0c7cb8435b77f9c7187a7ab50244d2432292974a8733c869",
+    "oracle/provenance/receipt-minsa-pp0068-mensual.json": "696f75e8f278c5954279806463b1cd63b5f67824c2c8e9eeb465cdb46fa60319",
+    "work/data/consistent.csv": "9a42c2379f3f782ac99b8c29c40a6471d965ee4639c952461779619301085c72",
+    "work/data/inverted_sequence.csv": "ca81172dfee33642076622249831e405433a92b811eb0e424fcf499f3a14f662",
+    "work/data/mixed_cutoff.csv": "0e56b830076d4291f18d1c4aa8803b0395f3dc497ef9e6e5a533c78c6dc34f13",
+    "work/data/pliego_011.csv": "5003822428992566f5b1957bad83c4177f79a90784c2e035489a6dbae09dd0a7"
+  }
+}

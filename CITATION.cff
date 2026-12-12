@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use ExoCheck in research, teaching, or CI workflows, please cite it as below."
+title: "ExoCheck: An Open External-Oracle Protocol and Bilingual Labs for Independently Verifying Agent-Written Research Code"
+authors:
+  - family-names: "Hugo Quispe"
+    given-names: "Railly"
+    affiliation: "Crafter Research"
+  - name: "Crafter Research"
+version: 0.1.0
+date-released: 2026-12-10
+repository-code: "https://github.com/crafter-research/exocheck"
+url: "https://exocheck.crafter.ing"
+license: Apache-2.0
+keywords:
+  - research-software-engineering
+  - software-verification
+  - external-oracle
+  - acceptance-boundary
+  - ai-coding-agents
+  - mutation-testing
+  - property-based-testing
+  - reproducibility
+  - bilingual-education
+  - python
+  - r
+type: software
+abstract: >-
+  ExoCheck defines an open, language-agnostic acceptance-boundary protocol (exocheck/0.1)
+  and bilingual (Spanish/English) reproducible research software labs where verification
+  authority lives in a SHA-256 hash-pinned external oracle outside the coding agent's
+  editable workspace.

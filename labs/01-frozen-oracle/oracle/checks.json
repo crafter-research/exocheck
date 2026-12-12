@@ -1,0 +1,31 @@
+{
+  "protocol": "exocheck/0.1",
+  "lab_id": "01-frozen-oracle",
+  "output_root": "out",
+  "scenarios": [
+    {
+      "id": "consistent",
+      "artifact": "consistent.json",
+      "kind": "summary",
+      "description": "Single-cutoff receipted MEF PP0068 diario slice for E.11.011 (M. DE SALUD, as_of 2026-12-09)."
+    },
+    {
+      "id": "mixed_cutoff",
+      "artifact": "mixed_cutoff.json",
+      "kind": "error",
+      "description": "Mixed receipted diario (2026-12-09) and mensual (2026-11-30) PP0068 rows must fail loudly with MIXED_CUTOFF."
+    },
+    {
+      "id": "inverted_sequence",
+      "artifact": "inverted_sequence.json",
+      "kind": "summary",
+      "description": "Constructed stress case derived from the 2026-12-09 PP0068 slice (see oracle/provenance/derivations.json): certification reduced below comp_anual so certificado_sin_comprometer_c == -18500000; must preserve negatives, emit SECUENCIA_INVERTIDA, and set cuello to null."
+    },
+    {
+      "id": "pliego_011",
+      "artifact": "pliego_011.json",
+      "kind": "summary",
+      "description": "Receipted full generica slice (2026-12-09) containing both E.11.011 (MINSA) and E.01.011 (Despacho Presidencial); must key on full ancestor E.11.011 to avoid +S/ 42,246,370.00 silent inflation."
+    }
+  ]
+}

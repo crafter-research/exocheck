@@ -1,0 +1,75 @@
+{
+  "consistent": {
+    "kind": "summary",
+    "as_of": "2026-12-09",
+    "pliego_key": "E.11.011",
+    "metrics_c": {
+      "pim_c": 5927072400,
+      "certificacion_c": 5374799328,
+      "comp_anual_c": 5235651002,
+      "comp_mensual_c": 5143752415,
+      "devengado_c": 2008818139,
+      "girado_c": 1985637693,
+      "por_certificar_c": 552273072,
+      "certificado_sin_comprometer_c": 139148326,
+      "comp_anual_sin_mensual_c": 91898587,
+      "comprometido_sin_devengar_c": 3134934276,
+      "devengado_sin_girar_c": 23180446,
+      "saldo_por_devengar_c": 3918254261
+    },
+    "flags": [],
+    "cuello": "comprometido_sin_devengar"
+  },
+  "mixed_cutoff": {
+    "kind": "error",
+    "error": "MIXED_CUTOFF",
+    "as_of_dates": [
+      "2026-11-30",
+      "2026-12-09"
+    ]
+  },
+  "inverted_sequence": {
+    "kind": "summary",
+    "as_of": "2026-12-09",
+    "pliego_key": "E.11.011",
+    "metrics_c": {
+      "pim_c": 5927072400,
+      "certificacion_c": 5217151002,
+      "comp_anual_c": 5235651002,
+      "comp_mensual_c": 5143752415,
+      "devengado_c": 2008818139,
+      "girado_c": 1985637693,
+      "por_certificar_c": 709921398,
+      "certificado_sin_comprometer_c": -18500000,
+      "comp_anual_sin_mensual_c": 91898587,
+      "comprometido_sin_devengar_c": 3134934276,
+      "devengado_sin_girar_c": 23180446,
+      "saldo_por_devengar_c": 3918254261
+    },
+    "flags": [
+      "SECUENCIA_INVERTIDA"
+    ],
+    "cuello": null
+  },
+  "pliego_011": {
+    "kind": "summary",
+    "as_of": "2026-12-09",
+    "pliego_key": "E.11.011",
+    "metrics_c": {
+      "pim_c": 1186543407500,
+      "certificacion_c": 1147361651243,
+      "comp_anual_c": 1127391019519,
+      "comp_mensual_c": 1091213240706,
+      "devengado_c": 1041707129098,
+      "girado_c": 1020707247167,
+      "por_certificar_c": 39181756257,
+      "certificado_sin_comprometer_c": 19970631724,
+      "comp_anual_sin_mensual_c": 36177778813,
+      "comprometido_sin_devengar_c": 49506111608,
+      "devengado_sin_girar_c": 20999881931,
+      "saldo_por_devengar_c": 144836278402
+    },
+    "flags": [],
+    "cuello": "comprometido_sin_devengar"
+  }
+}
